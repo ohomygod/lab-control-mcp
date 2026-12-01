@@ -3,7 +3,7 @@
 An **MCP server that operates the home AI lab** — health checks, model management,
 free local inference, and a *gated* remote shell across the **Mac mini (M4)** and the
 **Alienware (GTX 1070)**. Point any MCP client at it (Claude Code/Desktop, or a native
-iPad/MacBook client over Tailscale) and direct the lab from anywhere.
+iPad/MacBook client over Tailscale) and direct the lab from anywhere. Tiny and poor script
 
 ```bash
 uv sync
